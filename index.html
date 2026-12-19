@@ -1,228 +1,322 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>
-            portfolio
-        </title>
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-        <link rel="stylesheet" href="styles.css" />
-        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-    </head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fatima Aziz | Aspiring Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Fatima Aziz, a Computer Science student and aspiring full-stack developer focused on Java, web development and real-world projects.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
 
-    <body id="grad1">
-    
-    <div class="title">
+<body id="grad1">
+
+    <!-- ===== Navigation ===== -->
+    <nav class="nav" aria-label="Main">
         <ul>
             <li><a href="#intro">Intro</a></li>
+            <li><a href="#about">About</a></li>
             <li><a href="#skill">Skills</a></li>
-            <li><a href="#service">Service</a></li>
-            <li><a href="#project">Featured Projects</a></li>
+            <li><a href="#service">Services</a></li>
+            <li><a href="#project">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-        <br><br><br>
-        <h1 class="underline">
-            Aspiring<br>
-            <span style="color: #0c45d4">Full-Stack</span><br>
-            Developer
+        <a class="nav-resume" href="https://docs.google.com/document/d/1BW9jqn1q2BUt17gqKWdGQYUmN4DEC60vBDlSEmAVfq0/edit?tab=t.0" target="_blank" rel="noopener noreferrer">Resume</a>
+    </nav>
+
+    <!-- ===== Hero ===== -->
+    <header class="hero title" id="intro">
+        <span class="spark" style="left:10%;top:26%"></span>
+        <span class="spark" style="left:84%;top:20%;animation-delay:1.4s"></span>
+        <span class="spark" style="left:72%;top:78%;animation-delay:2.6s"></span>
+        <span class="spark" style="left:18%;top:82%;animation-delay:.7s"></span>
+
+        <p class="eyebrow reveal">Hi, I'm Fatima Aziz</p>
+        <h1 aria-label="Aspiring Full-Stack Developer">
+            <span class="line" data-split>Aspiring</span>
+            <span class="line accent" data-split>Full-Stack</span>
+            <span class="line" data-split>Developer</span>
         </h1>
-        
-        <h2 id="intro">
-            Hi, I'm Fatima Aziz
-        </h2>
-        
-        <p> Java Developer | JavaScript | HTML | CSS
-            <br>Python | C++ | Building Real-World Projects</p>
-        
-        <h3>Short Introduction</h3>
-        <p>I am a passionate software developer who enjoys building
-        <br>clean, responsive, and user-friendly web applications. I love
-        <br>learning new technologies, solving programming challenges,
-        <br>and creating projects that improve my skills. My goal is to
-        <br>become a full-stack developer by combining modern frontend
-        <br>development with powerful Java backend applications.</p>
-        
 
-
-        <a href="https://github.com/fatimaaziz27?tab=repositories" class="button" target="_blank" rel="noopener noreferrer">View Projects</a>
-        <button class="button">Download Resume</button>
-        <button class="button"><a href="#Contact" style="color: #ffffff">Contact Me</a></button>
-
-        <br><br><br>
-        <h2 class="underline">About Me</h2>
-        <p>
-            Hello! I'm Fatima Aziz, a software developer with a strong interest in web development and
-            <br>Java programming. I enjoy turning ideas into real applications using HTML, CSS,
-            <br>JavaScript, Java, Python, and C++. I believe that continuous learning and hands-on projects
-            <br>are the best ways to improve programming skills. I'm currently expanding my knowledge in
-            <br>frontend development while preparing to build complete full-stack applications
-            <br>using Spring Boot. When I'm not coding, I enjoy exploring new technologies, 
-            <br>solving programming problems, and improving my existing projects.
+        <p class="roles reveal">
+            <span>Java Developer</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Python</span><span>C++</span>
+        </p>
+        <p class="lead reveal">
+            I am a passionate software developer who enjoys building clean, responsive and
+            user-friendly web applications. I love learning new technologies, solving programming
+            challenges and creating projects that improve my skills. My goal is to become a
+            <mark>full-stack developer</mark> by combining modern frontend development with powerful
+            Java backend applications.
         </p>
 
-        <br>
-        <h2 class="underline">Statistics</h2>
-        <p>
-        <br>20+ Programming Projects
-        <br>100+ Coding Problems Practiced
-        <br>5+ Programming Languages
-        <br>Always Learning
-        </p>
-
-        <br>
-        <h2 class="underline" id="skill">Skills</h2>
-        <div class="newspaper">
-            
-            <b> Frontend </b><br>
-            <p>
-            HTML5<br>
-            CSS3<br>
-            Responsive Design<br>
-            Flexbox<br>
-            CSS Grid<br>
-            JavaScript (ES6)<br>
-            </p>
-
-            <b .next-column> Backend </b><br>
-            <p>
-            Java<br>
-            Object-Oriented Programming<br>
-            Spring Boot (Learning)<br><br><br>
-            </p>
-
-            <b .next-column> Programming Languages </b><br>
-            <p>
-            Java<br>
-            Python<br>
-            C++<br>
-            JavaScript<br>
-            C<br><br>
-            </p>
-
-            <b .next-column> Tools </b><br>
-            <p>
-            Git<br>
-            GitHub<br>
-            VS Code<br>
-            IntelliJ IDEA<br>
-            Postman
-            </p>
-
+        <div class="actions reveal">
+            <a href="https://github.com/fatimaaziz27?tab=repositories" class="button" target="_blank" rel="noopener noreferrer">View Projects</a>
+            <a href="https://docs.google.com/document/d/1BW9jqn1q2BUt17gqKWdGQYUmN4DEC60vBDlSEmAVfq0/edit?tab=t.0" class="button ghost" target="_blank" rel="noopener noreferrer">Download Resume</a>
+            <a href="#contact" class="button ghost">Contact Me</a>
         </div>
+        <a class="scroll-cue" href="#about" aria-label="Scroll to About"><span></span></a>
+    </header>
 
-        <br>
-        <h2 class="underline" id="service"> Services </h2>
-        
-        <h4 style= "color: #030B1f"> Web Development </h4>
-        <p>Creating responsive and modern websites using HTML, CSS, and JavaScript.</p>
-        
-        <h4 style= "color: #030B1f"> Java Applications </h4>
-        <p>Developing object-oriented desktop and console applications using Java.</p>
-        
-        <h4 style= "color: #030B1f"> UI Design </h4>
-        <p>Designing clean, responsive, and user-friendly interfaces.</p>
-        
-        <h4 style= "color: #030B1f"> API Integration </h4>
-        <p>Connecting frontend applications with backend REST APIs.</p>
+    <main>
+        <!-- ===== About + Statistics ===== -->
+        <section id="about">
+            <div class="container two">
+                <div class="reveal">
+                    <h2 class="underline" data-scramble>About Me</h2>
+                    <p>
+                        Hello! I'm Fatima Aziz, a software developer with a strong interest in web development and
+                        Java programming. I enjoy turning ideas into real applications using HTML, CSS,
+                        JavaScript, Java, Python and C++. I believe that continuous learning and hands-on projects
+                        are the best ways to improve programming skills.
+                    </p>
+                    <p>
+                        I'm currently expanding my knowledge in frontend development while preparing to build
+                        complete full-stack applications using Spring Boot. When I'm not coding, I enjoy exploring
+                        new technologies, solving programming problems and improving my existing projects.
+                    </p>
+                </div>
+                <div class="stats reveal" aria-label="Statistics">
+                    <div><b data-count="20" data-suffix="+">20+</b><span>Programming Projects</span></div>
+                    <div><b data-count="100" data-suffix="+">100+</b><span>Coding Problems Practiced</span></div>
+                    <div><b data-count="5" data-suffix="+">5+</b><span>Programming Languages</span></div>
+                    <div><b class="ser">Always</b><span>Learning</span></div>
+                </div>
+            </div>
+        </section>
 
-        <br>
-        <h2 class="underline" id="project"> Featured Projects </h2>
-        <div class="col">
-            <b>Bus Ticket Booking System </b>
-            <p>
-            A Java-based application for booking bus tickets with seat selection, passenger management, and fare calculation.
-            <br><span style="color: #030B1f; font-weight: bold;"> Technologies:</span>
-            <br>Java, OOP
-            </p>
+        <div class="beam"></div>
 
-            <b .next-column> Student Result Management System </b><br>
-            <p>
-            Manage student records, calculate grades, percentages, and generate results.
-            <br><span style="color: #030B1f; font-weight: bold;"> Technologies:</span>
-            <br>Java, MySQL<br>
-            </p>
+        <!-- ===== Skills ===== -->
+        <section id="skill">
+            <div class="container">
+                <h2 class="underline reveal" data-scramble>Skills</h2>
+                <div class="newspaper cards">
+                    <div class="card reveal">
+                        <h3>Frontend</h3>
+                        <ul class="chips"><li>HTML5</li><li>CSS3</li><li>Responsive Design</li><li>Flexbox</li><li>CSS Grid</li><li>JavaScript (ES6)</li></ul>
+                    </div>
+                    <div class="card reveal">
+                        <h3>Backend</h3>
+                        <ul class="chips"><li>Java</li><li>Object-Oriented Programming</li><li class="soon">Spring Boot (Learning)</li></ul>
+                    </div>
+                    <div class="card reveal">
+                        <h3>Programming Languages</h3>
+                        <ul class="chips"><li>Java</li><li>Python</li><li>C++</li><li>JavaScript</li><li>C</li></ul>
+                    </div>
+                    <div class="card reveal">
+                        <h3>Tools</h3>
+                        <ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li><li>IntelliJ IDEA</li><li>Postman</li></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-            <b .next-column> Password Generator </b><br>
-            <p>
-            A secure password generator supporting customizable password length and character sets.
-            <br><span style="color: #030B1f; font-weight: bold;"> Technologies:</span>
-            Python, JavaScript
-            <br><br>
-            </p>
+        <div class="beam"></div>
 
-            <b .next-column> HTML & CSS Practice </b><br>
-            <p>
-            A collection of responsive layouts, landing pages, navigation bars, cards, forms, and UI components.
-            <br><span style="color: #030B1f; font-weight: bold;"> Technologies:</span>
-            <br>HTML, CSS
-            <br><br>
-            </p>
+        <!-- ===== Services ===== -->
+        <section id="service">
+            <div class="container">
+                <h2 class="underline reveal" data-scramble>Services</h2>
+                <div class="cards">
+                    <article class="card service reveal"><small>01</small><h4>Web Development</h4><p>Creating responsive and modern websites using HTML, CSS and JavaScript.</p></article>
+                    <article class="card service reveal"><small>02</small><h4>Java Applications</h4><p>Developing object-oriented desktop and console applications using Java.</p></article>
+                    <article class="card service reveal"><small>03</small><h4>UI Design</h4><p>Designing clean, responsive and user-friendly interfaces.</p></article>
+                    <article class="card service reveal"><small>04</small><h4>API Integration</h4><p>Connecting frontend applications with backend REST APIs.</p></article>
+                </div>
+            </div>
+        </section>
 
-            <b .next-column> Java Practice Repository </b><br>
-            <p>
-                A repository containing Java fundamentals, OOP concepts, collections, exception handling, file handling, and coding exercises.
-            </p>
+        <div class="beam"></div>
+
+        <!-- ===== Featured Projects ===== -->
+        <section id="project">
+            <div class="container">
+                <h2 class="underline reveal" data-scramble>Featured Projects</h2>
+                <div class="col cards">
+                    <article class="card project reveal">
+                        <small>01</small><h4>Bus Ticket Booking System</h4>
+                        <p>A Java-based application for booking bus tickets with seat selection, passenger management and fare calculation.</p>
+                        <ul class="chips"><li>Java</li><li>OOP</li></ul>
+                        <a class="more" href="https://github.com/fatimaaziz27/BUS_TICKET_BOOKING_SYSTEM_JAVA" target="_blank" rel="noopener noreferrer">View source &rarr;</a>
+                    </article>
+                    <article class="card project reveal">
+                        <small>02</small><h4>Student Result Management System</h4>
+                        <p>Manage student records, calculate grades and percentages, and generate results.</p>
+                        <ul class="chips"><li>Java</li><li>MySQL</li></ul>
+                    </article>
+                    <article class="card project reveal">
+                        <small>03</small><h4>Password Generator</h4>
+                        <p>A secure password generator supporting customizable password length and character sets.</p>
+                        <ul class="chips"><li>Python</li><li>JavaScript</li></ul>
+                    </article>
+                    <article class="card project reveal">
+                        <small>04</small><h4>HTML &amp; CSS Practice</h4>
+                        <p>A collection of responsive layouts, landing pages, navigation bars, cards, forms and UI components.</p>
+                        <ul class="chips"><li>HTML</li><li>CSS</li></ul>
+                    </article>
+                    <article class="card project reveal">
+                        <small>05</small><h4>Java Practice Repository</h4>
+                        <p>Java fundamentals, OOP concepts, collections, exception handling, file handling and coding exercises.</p>
+                        <ul class="chips"><li>Java</li></ul>
+                        <a class="more" href="https://github.com/fatimaaziz27/ALL_ABOUT_JAVA" target="_blank" rel="noopener noreferrer">View source &rarr;</a>
+                    </article>
+                    <article class="card project more-card reveal">
+                        <small>+</small><h4>See everything</h4>
+                        <p>More projects and practice work are on my GitHub profile.</p>
+                        <a class="more" href="https://github.com/fatimaaziz27?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <div class="beam"></div>
+
+        <!-- ===== Why work with me + Education ===== -->
+        <section id="why">
+            <div class="container two">
+                <div>
+                    <h2 class="underline reveal" data-scramble>Why Work With Me?</h2>
+                    <ul class="ticks reveal">
+                        <li>Strong programming fundamentals</li>
+                        <li>Clean and organized code</li>
+                        <li>Problem-solving mindset</li>
+                        <li>Responsive web design</li>
+                        <li>Passionate about technology</li>
+                        <li>Continuous improvement</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="underline reveal" data-scramble>Education</h2>
+                    <div class="card reveal">
+                        <h4>Intermediate, Computer Science</h4>
+                        <p>Government College (GGDC Block-N), Karachi · Aug 2025 – Jun 2027.<br>Learning programming fundamentals, computer science concepts and web development.</p>
+                    </div>
+                    <div class="card reveal">
+                        <h4>Java Development Certificate</h4>
+                        <p>NED Academy, NED University · Nov 17, 2025 – Jan 9, 2026.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="beam"></div>
+
+        <!-- ===== FAQ ===== -->
+        <section id="faq">
+            <div class="container">
+                <h2 class="underline reveal" data-scramble>Frequently Asked Questions</h2>
+                <div class="faq reveal">
+                    <details class="dropdown">
+                        <summary class="dropbtn">What technologies do you use?</summary>
+                        <div class="dropdown-content"><p>HTML, CSS, JavaScript, Java, Python, C++, SQL and Git.</p></div>
+                    </details>
+                    <details class="dropdown">
+                        <summary class="dropbtn">Are your websites responsive?</summary>
+                        <div class="dropdown-content"><p>Yes, every project is designed to work on desktop, tablet and mobile devices.</p></div>
+                    </details>
+                    <details class="dropdown">
+                        <summary class="dropbtn">Can you build Java backend applications?</summary>
+                        <div class="dropdown-content"><p>Yes. I develop Java applications and I'm currently expanding into Spring Boot for full-stack development.</p></div>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== Contact ===== -->
+    <footer id="contact">
+        <div class="container">
+            <h2 class="white_underline" data-scramble>Let's Work Together</h2>
+            <p>I'm always interested in learning, collaborating and building exciting software projects.</p>
+            <div class="contact-links">
+                <a href="mailto:fatimaaziz250907@gmail.com"><i class="fa fa-envelope" aria-hidden="true"></i> fatimaaziz250907@gmail.com</a>
+                <a href="https://github.com/fatimaaziz27" target="_blank" rel="noopener noreferrer"><i class="fa fa-github" aria-hidden="true"></i> github.com/fatimaaziz27</a>
+                <a href="https://www.linkedin.com/in/fatima-aziz-a38365361/" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+            </div>
+            <p class="copy">&copy; 2026 Fatima Aziz. All rights reserved.</p>
         </div>
+    </footer>
 
-        <br>
-        <div>
-            <h2 class="underline"> Why Work With Me? </h2>
-            <p>bull; Strong programming fundamentals<br>
-            bull; Clean and organized code<br>
-            bull; Problem-solving mindset<br>
-            bull; Responsive web design<br>
-            bull; Passionate about technology<br>
-            bull; Continuous improvement</p>
-        </div>
+<script>
+(function () {
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
 
-        <br>
-        <h2 class="underline"> Education </h2>
-        <p><span style="color: #030B1f; font-weight:bold;"> Bachelor's Degree in Computer Science </span><br>
-        Learning software engineering principles, programming, databases,<br> networking, and web development.
-        </p>
-        
-        <br>
-        <h2 class="underline"> Frequently Asked Questions </h2>
-        <div>
-        <div class="dropdown">
-        <button class="dropbtn" style="margin-right: 15px;"> What technologies do you use?</button>
-        <div class="dropdown-content">
-            <a href="#">HTML, CSS, JavaScript, Java, Python, C++, SQL, and Git.</a>
-        </div>
-        </div>
+  /* Hero letters fly in and assemble */
+  $$('[data-split]').forEach(function (line, li) {
+    var text = line.textContent; line.textContent = ''; line.setAttribute('aria-hidden', 'true');
+    text.split('').forEach(function (ch, i) {
+      var s = document.createElement('span'); s.className = 'ch'; s.textContent = ch;
+      if (!reduce) {
+        s.style.opacity = 0;
+        s.style.transform = 'translate(' + (Math.random() * 160 - 80) + 'px,' + (Math.random() * 160 - 80) + 'px) rotate(' + (Math.random() * 90 - 45) + 'deg) scale(.6)';
+        setTimeout(function () {
+          s.style.transition = 'transform 1s cubic-bezier(.2,.8,.2,1), opacity .7s';
+          s.style.opacity = 1; s.style.transform = 'none';
+        }, 150 + li * 280 + i * 65);
+      }
+      line.appendChild(s);
+    });
+  });
 
-        <div class="dropdown">
-        <button class="dropbtn" style="margin-right: 15px;"> Are your websites responsive? </button>
-        <div class="dropdown-content">
-            <a href="#">Yes, every project is designed to work on desktop, tablet, and mobile devices.</a>
-        </div>
-        </div>
+  /* Heading scramble */
+  var SYM = '<>/=?!*[]{}#%';
+  function scramble(el) {
+    if (reduce) return;
+    var original = el.textContent, frame = 0, total = 22;
+    var timer = setInterval(function () {
+      frame++;
+      var k = Math.floor(original.length * frame / total);
+      el.textContent = original.split('').map(function (c, i) {
+        return (i < k || c === ' ') ? c : SYM[Math.floor(Math.random() * SYM.length)];
+      }).join('');
+      if (frame >= total) { clearInterval(timer); el.textContent = original; }
+    }, 38);
+  }
 
-        <div class="dropdown">
-        <button class="dropbtn" style="margin-right: 15px;"> Can you build Java backend applications? </button>
-        <div class="dropdown-content">
-            <a href="#">Yes. I develop Java applications and I'm currently expanding into Spring Boot for full-stack development.</a>
-        </div>
-        </div>
-        
-        <br><br><br><br><br><br>
-        <footer id="contact">
-            <h2 class="white_underline" id="Contact"> Contact </h2>
-                <p Style="color: #ffffff"><span style=" color: #ffffff; font-weight:bold;">Let's Work Together</span>
-                <br>I'm always interested in learning, collaborating, and building exciting software projects.
-                <br>
-                <br><span style="color: #ffffff; display: inline-block; width: 20px; height: 50px; font-size: 20px;" >#9993;</span>
-                <span style=" color: #ffffff; font-weight:bold;">Email:</span>
-                your.email@example.com
-                <br>
-                <i style="color: #ffffff"; font-size:24px" class="fa">#xf09b;</i>
-                <span style=" color: #ffffff; font-weight:bold;">GitHub: </span>
-                <a href="https://github.com/fatimaaziz27" target="_blank" style="color: #ffffff"> github.com/fatimaaziz27</a>
-                </p>
-                <p style="color: #ffffff">&copy; 2026 Your Company. All rights reserved.</p>
-        </footer>
+  /* Count-up numbers */
+  function count(el) {
+    var end = +el.dataset.count, suf = el.dataset.suffix || '';
+    if (reduce) { el.textContent = end + suf; return; }
+    var t0 = performance.now(), dur = 1400;
+    (function tick(t) {
+      var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(end * e) + suf;
+      if (p < 1) requestAnimationFrame(tick);
+    })(t0);
+  }
 
+  /* Reveal on scroll */
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      var el = e.target; io.unobserve(el);
+      el.classList.add('in');
+      if (el.hasAttribute('data-scramble')) scramble(el);
+      el.querySelectorAll('[data-count]').forEach(count);
+      el.querySelectorAll('[data-scramble]').forEach(scramble);
+    });
+  }, { threshold: .2 });
+  $$('.reveal, .beam, [data-scramble], mark').forEach(function (el, i) {
+    if (el.classList.contains('card')) el.style.transitionDelay = (i % 4) * 90 + 'ms';
+    io.observe(el);
+  });
 
-        </div>
-    </body>
+  /* Highlight current section in menu */
+  var links = $$('.nav ul a'), secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  addEventListener('scroll', function () {
+    var y = scrollY + 180, cur = -1;
+    secs.forEach(function (s, i) { if (s && s.offsetTop <= y) cur = i; });
+    links.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
+  }, { passive: true });
+
+  /* Only one FAQ open at a time */
+  var ds = $$('.faq details');
+  ds.forEach(function (d) { d.addEventListener('toggle', function () { if (d.open) ds.forEach(function (o) { if (o !== d) o.open = false; }); }); });
+})();
+</script>
+</body>
 </html>
